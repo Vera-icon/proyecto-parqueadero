@@ -1,0 +1,141 @@
+/* Configuración general de la página */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    color: #333333;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Título principal */
+.alinearContenidoVertical {
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 25px;
+}
+
+h1 {
+    color: #333333;
+    font-size: 30px;
+    margin: 0;
+}
+
+/* Logo y mensaje */
+.contenedorLogo {
+    max-width: 420px;
+    margin: 0 auto 25px;
+    text-align: center;
+}
+
+.contenedorLogo img {
+    display: block;
+    margin: 0 auto 20px;
+}
+
+.contenedorLogo span {
+    display: block;
+    color: #555555;
+    font-size: 15px;
+    margin: 10px auto;
+}
+
+/* Campos de usuario y contraseña */
+.contenedorCampos {
+    max-width: 320px;
+    margin: 20px auto;
+}
+
+.contenedorCampos input {
+    display: block;
+    width: 280px;
+    max-width: 100%;
+    padding: 12px;
+    margin: 12px auto;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    font-size: 14px;
+    background-color: white;
+    color: #333333;
+}
+
+/* Recordar usuario y recuperar contraseña */
+.opcionesUsuario {
+    max-width: 320px;
+    margin: 20px auto;
+    text-align: center;
+}
+
+.recordarUsuario {
+    margin-bottom: 15px;
+}
+
+.recordarUsuario label {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: #444444;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.opcionesUsuario a {
+    display: block;
+    width: fit-content;
+    margin: 15px auto;
+    color: #174477;
+    text-decoration: none;
+}
+
+.opcionesUsuario a:hover {
+    text-decoration: underline;
+}
+
+/* Botones */
+button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    background-color: #174477;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    margin: 10px;
+}
+
+button:hover {
+    background-color: #0e2f55;
+}
+
+/* Registro */
+.registro {
+    margin-top: 25px;
+    color: #444444;
+    font-size: 15px;
+    text-align: center;
+}
+
+/* Botones de registro y visitantes */
+.contenedorBotones {
+    margin-top: 10px;
+    text-align: center;
+}
+
+/* Adaptación a celulares */
+@media (max-width: 480px) {
+    .contenedorCampos input {
+        width: 85%;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    .contenedorLogo img {
+        width: 45%;
+    }
+}
